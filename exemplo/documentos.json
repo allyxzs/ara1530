@@ -1,0 +1,40 @@
+{
+  "documents": [
+    {
+      "name": "Birth certificate copy",
+      "kind": "certificate",
+      "copies": 2,
+      "pages": 1,
+      "fee": 48.5,
+      "status": "ready",
+      "expiresInDays": 90
+    },
+    {
+      "name": "Signature recognition",
+      "kind": "signature",
+      "copies": 3,
+      "pages": 2,
+      "fee": 12.0,
+      "status": "pending",
+      "expiresInDays": 365
+    },
+    {
+      "name": "Property deed draft",
+      "kind": "deed",
+      "copies": 1,
+      "pages": 14,
+      "fee": 890.0,
+      "status": "pending",
+      "expiresInDays": 30
+    },
+    {
+      "name": "Address proof copy",
+      "kind": "copy",
+      "copies": 2,
+      "pages": 1,
+      "fee": 6.5,
+      "status": "ready",
+      "expiresInDays": 12
+    }
+  ]
+}
